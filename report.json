@@ -1,61 +1,70 @@
 {
-  "generatedAt": "2026-12-02T05:42:24.517225-06:00",
-  "reportDate": "December 02, 2026",
+  "generatedAt": "2026-12-03T09:46:36.127872-06:00",
+  "reportDate": "December 03, 2026",
   "reportType": "daily",
-  "summary": "As of December 2, 2026, three standout used SUVs (2020 or newer, mostly under 40 k mi) remain active and represent strong value for reliability-conscious buyers near Philadelphia area. These are: a low‑mileage 2022 Toyota RAV4 XLE AWD at Fred Beans Hyundai of Abington, a competitively priced 2022 RAV4 XLE AWD at Auto Lenders Williamstown, and a well‑equipped 2022 Subaru Forester Wilderness at PA Auto Sales. All are fee‑inclusive listings with no accidents reported. Hybrid options currently carry higher mileage or unclear reliability in these listings.",
+  "summary": "As of December 3 2026, we identified five active, high‑value used SUVs (2020 or newer, mostly under 40k mi) in the Philadelphia / southeastern PA / South NJ area that match criteria. Notably a 2022 Toyota RAV4 XLE AWD with 29,790 mi, a 2022 Toyota RAV4 XLE AWD with 64,373 mi (above 40k mi), and two strong‑value 2022 Subaru Forester Wilderness examples with ~31k and ~56k mi—all fee‑inclusive. One 2022 Honda CR‑V EX with 13k mi also stands out for its low mileage. All are active; verify history and O‑TD price.",
   "changes": [
     {
       "type": "new",
-      "text": "2022 Toyota RAV4 XLE AWD with 29,790 mi for $29,923 fee‑inclusive appears today at Fred Beans Hyundai of Abington.",
+      "text": "2022 Toyota RAV4 XLE AWD with 29,790 mi for $29,923 fee‑inclusive active at Fred Beans Hyundai of Abington.",
       "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa"
     },
     {
       "type": "new",
-      "text": "2022 Toyota RAV4 XLE AWD with 64,373 mi for $27,890 fee‑inclusive at Auto Lenders of Williamstown.",
+      "text": "2022 Toyota RAV4 XLE AWD with 64,373 mi for $27,350 fee‑inclusive at Auto Lenders of Williamstown.",
       "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa"
     },
     {
       "type": "new",
-      "text": "2022 Subaru Forester Wilderness AWD with 56,351 mi for $25,404 fee‑inclusive at PA Auto Sales in Philadelphia.",
+      "text": "2022 Subaru Forester Wilderness with 56,351 mi for $25,404 fee‑inclusive at PA Auto Sales in Philadelphia.",
       "url": "https://www.cars.com/shopping/subaru-forester-wilderness/philadelphia-pa/"
+    },
+    {
+      "type": "new",
+      "text": "2022 Subaru Forester Wilderness with 30,940 mi for $26,489 plus $490 doc fee at Central City Toyota (Wynnewood).",
+      "url": "https://www.centralcitytoyota.com/used-Philadelphia-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH514502"
+    },
+    {
+      "type": "new",
+      "text": "2022 Honda CR‑V EX with 13,000 mi for $29,490 fee‑inclusive at Auto Lenders Liquidation Center‑Williamstown.",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Toyota RAV4 XLE AWD vs base RAV4 LE AWD",
-      "comparison": "RAV4 XLE adds comfort and safety features like adaptive cruise control, power liftgate, blind-spot monitoring and upgraded infotainment compared to base LE; the feature set and resale value justify a modest price premium.",
+      "model": "Toyota RAV4 XLE AWD vs RAV4 LE AWD",
+      "comparison": "XLE AWD adds comfort and safety features like blind‑spot monitoring, power liftgate, and upgraded infotainment (Apple CarPlay, adaptive cruise control) compared to base LE; modest price premium justifiable via features and resale value.",
       "sourceUrls": [
-        "https://www.cars.com/shopping/toyota-rav4-2022/philadelphia-pa/",
         "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa"
       ]
     },
     {
-      "model": "Subaru Forester Wilderness vs standard Forester trims",
-      "comparison": "Wilderness adds rugged styling, lifted suspension, upgraded front fascia, and is equipped with Apple CarPlay, backup camera, blind‑spot monitoring and adaptive cruise control not always standard on base/Premium trims; ideal for light off‑road use.",
+      "model": "Subaru Forester Wilderness vs Forester Premium/Premium Plus",
+      "comparison": "Wilderness adds higher ground clearance (9.2 in), rugged styling, upgraded bumpers, standard roof rails—all‑wheel drive, plus standard Apple CarPlay, blind‑spot monitoring, adaptive cruise, better suited for outdoor use.",
       "sourceUrls": [
-        "https://www.cars.com/shopping/subaru-forester-wilderness/philadelphia-pa/",
-        "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/forester/2022_Forester_Brochure.pdf"
+        "https://www.capitalone.com/cars/used-subaru-forester/wilderness-in-philadelphia-pa",
+        "https://downloads.regulations.gov/NHTSA-2023-0022-0108/attachment_8.pdf#page=2"
       ]
     }
   ],
   "vehicles": [
     {
-      "id": "2022_Toyota_RAV4_XLE_AWD_FredBeans_Abington",
+      "id": "VIN‑not‑provided‑RAV4‑FredBeans‑2022",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "$29,923 (fee‑inclusive)",
+      "price": "$29,923 fee‑inclusive",
       "priceNumeric": 29923,
       "mileage": "29,790 miles",
       "mileageNumeric": 29790,
-      "location": "Fred Beans Hyundai, Abington, PA (~9 mi)",
+      "location": "Fred Beans Hyundai, Abington, PA",
       "vin": null,
       "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa",
       "availability": "active",
       "status": "new listing today",
-      "history": "Not stated; includes dealer fees",
-      "appleCarPlay": "likely standard (Capital One filters imply)",
+      "history": "Not stated — dealer confirmation required",
+      "appleCarPlay": "likely standard (XLE trim)",
       "backupCamera": "likely standard",
       "blindSpotMonitoring": "likely standard",
       "epaCityMpg": null,
@@ -63,36 +72,36 @@
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "VIN and detailed features not visible; confirm trim-sheet specifics and history report"
+        "VIN and detailed history not visible, verify accident/title"
       ],
-      "notes": "Lowest‑mileage RAV4 XLE AWD today; strong Toyota reliability and fee‑inclusive price make it top choice if clean history is confirmed.",
+      "notes": "Lowest‑mileage RAV4 XLE AWD; top reliability value if clean history confirmed.",
       "bestValueRank": 1,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Capital One listing with mileage and fee‑inclusive price",
+          "label": "Capital One listing",
           "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa"
         }
       ]
     },
     {
-      "id": "2022_Toyota_RAV4_XLE_AWD_AutoLenders_Williamstown",
+      "id": "VIN‑not‑provided‑RAV4‑AutoLenders‑2022",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "$27,890 (fee‑inclusive)",
-      "priceNumeric": 27890,
+      "price": "$27,350 fee‑inclusive",
+      "priceNumeric": 27350,
       "mileage": "64,373 miles",
       "mileageNumeric": 64373,
-      "location": "Auto Lenders, Williamstown, NJ (~21 mi)",
+      "location": "Auto Lenders, Williamstown, NJ",
       "vin": null,
       "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa",
       "availability": "active",
       "status": "new listing today",
-      "history": "Not stated; includes dealer fees",
+      "history": "Not stated — dealer confirmation required",
       "appleCarPlay": "likely standard",
       "backupCamera": "likely standard",
       "blindSpotMonitoring": "likely standard",
@@ -101,36 +110,36 @@
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Mileage well over 40 k mi; verify mechanical condition and total out‑the‑door fees"
+        "Mileage over 40k mi; confirm mechanical condition and full out‑the‑door fees"
       ],
-      "notes": "Second‑lowest fee‑inclusive price; still strong reliability but mileage raises concern.",
-      "bestValueRank": 2,
+      "notes": "Second‑lowest price but higher miles warrant inspection.",
+      "bestValueRank": 3,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Capital One listing with mileage and fee‑inclusive price",
+          "label": "Capital One listing",
           "url": "https://www.capitalone.com/cars/used-2022-toyota-rav4/xle-in-philadelphia-pa"
         }
       ]
     },
     {
-      "id": "2022_Subaru_Forester_Wilderness_PA_Auto_Sales",
+      "id": "JF2SKALC1NH435893‑Forester‑PAAutoSales",
       "year": 2022,
       "make": "Subaru",
       "model": "Forester",
       "trim": "Wilderness AWD",
-      "price": "$25,404 (fee‑inclusive)",
+      "price": "$25,404 fee‑inclusive",
       "priceNumeric": 25404,
       "mileage": "56,351 miles",
       "mileageNumeric": 56351,
-      "location": "PA Auto Sales, Philadelphia, PA (~10 mi)",
+      "location": "PA Auto Sales, Philadelphia, PA",
       "vin": "JF2SKALC1NH435893",
       "url": "https://www.cars.com/shopping/subaru-forester-wilderness/philadelphia-pa/",
       "availability": "active",
       "status": "new listing today",
-      "history": "Not stated; fee‑inclusive",
+      "history": "Not stated — verify",
       "appleCarPlay": "standard",
       "backupCamera": "standard",
       "blindSpotMonitoring": "standard",
@@ -139,17 +148,93 @@
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Mileage above 40 k mi; confirm full vehicle history and out‑the‑door cost"
+        "Mileage above 40k mi; confirm vehicle history report and total cost"
       ],
-      "notes": "Most affordable Wilderness AWD with full features and Subaru’s strong reliability; excellent value for outdoor capabilities.",
-      "bestValueRank": 3,
+      "notes": "Most affordable Wilderness with full features and strong reliability; great for outdoor use.",
+      "bestValueRank": 2,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Cars.com listing with full features, mileage, MPG and VIN",
+          "label": "Cars.com listing",
           "url": "https://www.cars.com/shopping/subaru-forester-wilderness/philadelphia-pa/"
+        }
+      ]
+    },
+    {
+      "id": "JF2SKAMC7NH514502‑Forester‑CentralCityToyota",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Wilderness AWD",
+      "price": "$26,489 plus $490 doc fee",
+      "priceNumeric": 26979,
+      "mileage": "30,940 miles",
+      "mileageNumeric": 30940,
+      "location": "Central City Toyota, Wynnewood, PA",
+      "vin": "JF2SKAMC7NH514502",
+      "url": "https://www.centralcitytoyota.com/used-Philadelphia-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH514502",
+      "availability": "active",
+      "status": "new listing today",
+      "history": "No accidents on Carfax per dealer claim; one‑owner, 12 service records",
+      "appleCarPlay": "stated (Android Auto too)",
+      "backupCamera": "stated",
+      "blindSpotMonitoring": "stated",
+      "epaCityMpg": 25,
+      "epaHighwayMpg": 28,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Excludes tax/title; verify final out‑the‑door price"
+      ],
+      "notes": "Low‑mileage Wilderness with confirmed history statements and strong feature set—excellent value.",
+      "bestValueRank": 1,
+      "changes": [
+        "new"
+      ],
+      "sources": [
+        {
+          "label": "Dealer listing with features and Carfax claims",
+          "url": "https://www.centralcitytoyota.com/used-Philadelphia-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH514502"
+        }
+      ]
+    },
+    {
+      "id": "VIN‑not‑provided‑CRV‑AutoLenders‑2022",
+      "year": 2022,
+      "make": "Honda",
+      "model": "CR‑V",
+      "trim": "EX",
+      "price": "$29,490 fee‑inclusive",
+      "priceNumeric": 29490,
+      "mileage": "13,000 miles",
+      "mileageNumeric": 13000,
+      "location": "Auto Lenders Liquidation Center, Williamstown, NJ",
+      "vin": null,
+      "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa",
+      "availability": "active",
+      "status": "new listing today",
+      "history": "Not stated — dealer confirmation required",
+      "appleCarPlay": "likely standard (EX trim)",
+      "backupCamera": "likely standard",
+      "blindSpotMonitoring": "likely standard",
+      "epaCityMpg": 27,
+      "epaHighwayMpg": 32,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Confirm trim equipment and history; price slightly high for low mileage"
+      ],
+      "notes": "Lowest‑mileage SUV in report; Honda reliability strong—worth confirming out‑the‑door cost and features.",
+      "bestValueRank": 4,
+      "changes": [
+        "new"
+      ],
+      "sources": [
+        {
+          "label": "Autotrader listing summary",
+          "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
         }
       ]
     }
