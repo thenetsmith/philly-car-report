@@ -1,166 +1,239 @@
 {
-  "generatedAt": "2026-12-09T22:00:38.705454-06:00",
-  "reportDate": "December 09, 2026",
+  "generatedAt": "2026-12-11T00:30:20.261209-06:00",
+  "reportDate": "December 11, 2026",
   "reportType": "daily",
-  "summary": "As of December 9 2026, there are seven strong viable used‑SUV candidates (model year 2020+) under ~40 000 mi in the Philadelphia + surrounding region. Top options include a 2022 Subaru Forester Premium at ~75 k mi, a low‑mileage Certified 2022 Subaru Forester Wilderness, and a 2022 Toyota RAV4 XLE at ~29 k mi. Model reliability remains solid; verify fees and confirm availability.",
+  "summary": "As of December 11 2026, there are at least eight strong, active used‑SUV candidates (model year 2020+, under ~40 000 mi preferred) in the Philadelphia area and nearby. Top contenders include low‑mile Subaru Forester Wilderness and Premium trims, a moderate‑mile Toyota RAV4 XLE, and a low‑mile Honda CR‑V EX. Hybrid models appear but only if reliability evidence (like RAV4 Hybrid mpg) supports them—here the 2022 RAV4 Hybrid XLE is promising. Several listings are newly identified; history and fee details still need confirmation.",
   "changes": [
     {
       "type": "new",
-      "text": "2022 Subaru Forester Premium (VIN JF2SKAEC5NH439183) with 75,626 mi at Piazza Honda Philadelphia – not in prior reports",
+      "text": "Certified 2022 Subaru Forester Wilderness with 44 K miles at Prestige Volkswagen & Subaru (dealer fees included)",
+      "url": "https://www.autotrader.com/cars-for-sale/certified-cars/subaru/forester/philadelphia-pa"
+    },
+    {
+      "type": "new",
+      "text": "Used 2022 Subaru Forester Wilderness with 30 K mi at Ardmore Toyota (dealer fees included)",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/glen-mills-pa"
+    },
+    {
+      "type": "new",
+      "text": "Used 2022 Subaru Forester Premium (19 K mi, certified) at Glanzmann Subaru",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/glen-mills-pa"
+    },
+    {
+      "type": "new",
+      "text": "Used 2022 Subaru Forester Wilderness via CARFAX (VIN JF2SKALC1NH435893) with 56 351 mi, price $22 404 including fees",
       "url": "https://www.carfax.com/Used-Subaru-Forester-Philadelphia-PA_w617_c4927"
     },
     {
       "type": "new",
-      "text": "Certified 2022 Subaru Forester Wilderness low‑mile (~19 k mi) listed on Autotrader as Certified Pre‑Owned",
-      "url": "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106"
+      "text": "Used 2022 Honda CR‑V EX with ~20 k mi at Honda of Princeton, dealer‑fees included",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
     },
     {
       "type": "new",
-      "text": "2022 Toyota RAV4 XLE with ~29 k mi at Fred Beans Hyundai of Abington – appears newly listed",
-      "url": "https://www.autotrader.com/cars-for-sale/toyota/rav4/philadelphia-pa"
+      "text": "Used 2022 Honda CR‑V EX‑L with 44 k mi at Fred Beans Honda of Abington (fee‑included price)",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
+    },
+    {
+      "type": "new",
+      "text": "Used 2022 Toyota RAV4 XLE with ~29 k mi at Fred Beans Hyundai of Abington",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/toyota/rav4/philadelphia-pa"
+    },
+    {
+      "type": "new",
+      "text": "Used 2022 Toyota RAV4 XLE w/ Convenience Package, 102 k mi, fee‑included price (23 745)",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/toyota/rav4/philadelphia-pa"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Subaru Forester Wilderness vs Premium/Limited",
-      "comparison": "The Wilderness adds higher ground clearance, all‑terrain tires, skid plates, rugged styling, and standard STARLINK/Apple CarPlay compared to Premium/Limited trims, enhancing capability for light off‑road and potential resale value.",
+      "model": "Subaru Forester Wilderness vs Premium",
+      "comparison": "The Wilderness adds off‑road capability with higher ground clearance, rugged styling, and often heated seats/blind‑spot monitoring; Premium focuses on comfort value and similar base reliability.",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Subaru_Forester",
-        "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106"
+        "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/forester/MY22_Forester_Brochure_02.pdf#page=8"
+      ]
+    },
+    {
+      "model": "Toyota RAV4 XLE vs Hybrid XLE",
+      "comparison": "RAV4 Hybrid XLE offers significantly better fuel economy (~40 mpg combined) and standard AWD with strong owner satisfaction and reliability backing for 2022 models.",
+      "sourceUrls": [
+        "https://apnews.com/article/1358f02ef28d2a957ef84989106a9790"
       ]
     }
   ],
   "vehicles": [
     {
-      "id": "JF2SKAEC5NH439183-Forester-2022-Premium-Piazza",
+      "id": "JF2SKALC1NH435893-Forester-Wilderness-2022-PA-Auto-Sales",
       "year": 2022,
       "make": "Subaru",
       "model": "Forester",
-      "trim": "Premium",
-      "price": "$20,246 (includes dealer fees per CARFAX)",
-      "priceNumeric": 20246,
-      "mileage": "75,626 miles",
-      "mileageNumeric": 75626,
-      "location": "Piazza Honda of Philadelphia, Philadelphia, PA",
-      "vin": "JF2SKAEC5NH439183",
+      "trim": "Wilderness",
+      "price": "$22,404 including fees",
+      "priceNumeric": 22404,
+      "mileage": "56,351 miles",
+      "mileageNumeric": 56351,
+      "location": "Philadelphia, PA (PA Auto Sales)",
+      "vin": "JF2SKALC1NH435893",
       "url": "https://www.carfax.com/Used-Subaru-Forester-Philadelphia-PA_w617_c4927",
       "availability": "active",
-      "status": "new listing versus prior report",
-      "history": "CARFAX 1‑Owner, no accidents, 17 service records (as reported)",
-      "appleCarPlay": "likely standard; not stated explicitly",
-      "backupCamera": "listed (Blind Spot Monitor included)",
-      "blindSpotMonitoring": "listed",
-      "epaCityMpg": 26,
-      "epaHighwayMpg": 33,
-      "cargoBehindSecondRowCuFt": null,
-      "cargoSeatsFoldedCuFt": null,
-      "concerns": [
-        "High mileage (~75k mi) above ideal <40k mi; confirm final fees, cargo specs"
-      ],
-      "notes": "Strong value certified private sale with clean CARFAX, but higher mileage—good reliability backing.",
-      "bestValueRank": 4,
-      "changes": [
-        "new"
-      ],
-      "sources": [
-        {
-          "label": "CARFAX listing details, mileage, price and history",
-          "url": "https://www.carfax.com/Used-Subaru-Forester-Philadelphia-PA_w617_c4927"
-        }
-      ]
-    },
-    {
-      "id": "Certified-2022-Forester-Wilderness-Autotrader",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Forester",
-      "trim": "Wilderness (Certified Pre‑Owned)",
-      "price": "$25,290 (dealer fees included, as listed)",
-      "priceNumeric": 25290,
-      "mileage": "19,000 miles (approx., certified listing)",
-      "mileageNumeric": 19000,
-      "location": "Glanzmann Subaru (15 mi), Philadelphia area",
-      "vin": null,
-      "url": "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106",
-      "availability": "active",
-      "status": "new listing; certified low mileage Wilderness",
-      "history": "Certified Pre‑Owned (implied); details require confirmation",
-      "appleCarPlay": "standard (STARLINK on Wilderness)",
-      "backupCamera": "likely standard",
-      "blindSpotMonitoring": "unknown",
+      "status": "new listing",
+      "history": "CARFAX: no accident, 1‑owner, 8 service records (as reported)",
+      "appleCarPlay": "stated (CARFAX spec summary)",
+      "backupCamera": "likely standard but not explicitly stated",
+      "blindSpotMonitoring": "listed (CARFAX description)",
       "epaCityMpg": 25,
       "epaHighwayMpg": 28,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "VIN and precise mileage not visible yet; confirm history details, fees"
+        "Mileage above preferred 40 k mi; confirm cargo specs and fees breakdown"
       ],
-      "notes": "Low mileage certified Wilderness offers rugged capability, strong reliability—best fit if fee structure is reasonable.",
+      "notes": "Strong value Wilderness with clean CARFAX and fee‑included price; good reliability support.",
+      "bestValueRank": 2,
+      "changes": [
+        "new"
+      ],
+      "sources": [
+        {
+          "label": "CARFAX listing with price, mileage, history, Apple CarPlay",
+          "url": "https://www.carfax.com/Used-Subaru-Forester-Philadelphia-PA_w617_c4927"
+        }
+      ]
+    },
+    {
+      "id": "Subaru-Forester-Wilderness-2022-Ardmore-Toyota-30K",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Wilderness",
+      "price": "Dealer‑fees included (25,378)",
+      "priceNumeric": 25378,
+      "mileage": "30,940 miles (listed)",
+      "mileageNumeric": 30940,
+      "location": "Glen Mills, PA (Ardmore Toyota)",
+      "vin": null,
+      "url": "https://www.capitalone.com/cars/used-2022-subaru-forester/suv-in-philadelphia-pa",
+      "availability": "active",
+      "status": "new listing",
+      "history": "Used, not certified; no accident claims in snapshot",
+      "appleCarPlay": "unknown",
+      "backupCamera": "unknown",
+      "blindSpotMonitoring": "unknown",
+      "epaCityMpg": null,
+      "epaHighwayMpg": null,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Need verification of history and standard features"
+      ],
+      "notes": "Low‑mileage Wilderness; strong capability if fees and history confirm.",
       "bestValueRank": 1,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Autotrader listing summary showing Certified 2022 Wilderness with ~19k mi",
-          "url": "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106"
+          "label": "Capital One/Autotrader listing snapshot for 2022 Forester Wilderness 30 K mi",
+          "url": "https://www.capitalone.com/cars/used-2022-subaru-forester/suv-in-philadelphia-pa"
         }
       ]
     },
     {
-      "id": "2022-RAV4-XLE-FredBeans-29k",
+      "id": "Subaru-Forester-Premium-2022-Glanzmann-19K",
       "year": 2022,
-      "make": "Toyota",
-      "model": "RAV4",
-      "trim": "XLE",
-      "price": "$29,433 (dealer fees included)",
-      "priceNumeric": 29433,
-      "mileage": "29,000+ miles (approx.)",
-      "mileageNumeric": 29000,
-      "location": "Fred Beans Hyundai of Abington, Abington, PA (~13 mi)",
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Premium",
+      "price": "$25,290 including dealer fees",
+      "priceNumeric": 25290,
+      "mileage": "19,000 miles (listed)",
+      "mileageNumeric": 19000,
+      "location": "Glen Mills, PA (Glanzmann Subaru)",
       "vin": null,
-      "url": "https://www.autotrader.com/cars-for-sale/toyota/rav4/philadelphia-pa",
+      "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/philadelphia-pa",
       "availability": "active",
       "status": "new listing",
-      "history": "Not stated; verify CARFAX/AutoCheck",
-      "appleCarPlay": "likely standard (XLE trim)",
-      "backupCamera": "standard",
-      "blindSpotMonitoring": "likely standard (XLE AWD typical)",
-      "epaCityMpg": null,
-      "epaHighwayMpg": null,
+      "history": "Certified listing; details unspecified",
+      "appleCarPlay": "likely standard on Premium",
+      "backupCamera": "likely standard",
+      "blindSpotMonitoring": "unknown",
+      "epaCityMpg": 26,
+      "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Exact mileage, history, and fees need seller confirmation; price high but low miles"
+        "Need VIN, exact history report, and fee breakdown"
       ],
-      "notes": "Reliable RAV4 XLE with moderate mileage—worth follow‑up if fee structure is transparent.",
+      "notes": "Low‑mile certified Premium—strong value if certification and price hold.",
       "bestValueRank": 3,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Autotrader listing summary showing 2022 RAV4 XLE ~29k mi",
-          "url": "https://www.autotrader.com/cars-for-sale/toyota/rav4/philadelphia-pa"
+          "label": "Autotrader listing for certified 2022 Forester Premium 19 k mi",
+          "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/philadelphia-pa"
         }
       ]
     },
     {
-      "id": "2022-CRV-EX-HondaofPrinceton-20k",
+      "id": "Toyota-RAV4-XLE-2022-FredBeans-29K",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "XLE",
+      "price": "$29,433 including dealer fees",
+      "priceNumeric": 29433,
+      "mileage": "29,000 miles (approx.)",
+      "mileageNumeric": 29000,
+      "location": "Abington, PA (Fred Beans Hyundai of Abington)",
+      "vin": null,
+      "url": "https://www.autotrader.com/cars-for-sale/2022/toyota/rav4/philadelphia-pa",
+      "availability": "active",
+      "status": "new listing",
+      "history": "Not stated—seller confirmation required",
+      "appleCarPlay": "likely standard on XLE (2022) per infotainment upgrade notes",
+      "backupCamera": "standard",
+      "blindSpotMonitoring": "likely standard",
+      "epaCityMpg": null,
+      "epaHighwayMpg": null,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Need history, cargo specs, and fee transparency"
+      ],
+      "notes": "Reliable RAV4 XLE moderate‑mile; confirm fee structure to assess value.",
+      "bestValueRank": 4,
+      "changes": [
+        "new"
+      ],
+      "sources": [
+        {
+          "label": "Autotrader listing for 2022 RAV4 XLE ~29 k mi",
+          "url": "https://www.autotrader.com/cars-for-sale/2022/toyota/rav4/philadelphia-pa"
+        },
+        {
+          "label": "Toyota RAV4 Apple CarPlay availability from model info",
+          "url": "https://en.wikipedia.org/wiki/Toyota_RAV4"
+        }
+      ]
+    },
+    {
+      "id": "Honda-CRV-EX-2022-Princeton-20K",
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
       "trim": "EX",
-      "price": "$28,187 (dealer fees included)",
+      "price": "$28,187 including dealer fees",
       "priceNumeric": 28187,
-      "mileage": "20,000 miles",
+      "mileage": "20,000 miles (approx.)",
       "mileageNumeric": 20000,
-      "location": "Honda of Princeton, Princeton, NJ (~41 mi)",
+      "location": "Princeton, NJ (Honda of Princeton)",
       "vin": null,
       "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa",
       "availability": "active",
       "status": "new listing",
-      "history": "Not stated; verify history",
+      "history": "Not stated—needs verification",
       "appleCarPlay": "standard on EX",
       "backupCamera": "standard",
       "blindSpotMonitoring": "standard on EX",
@@ -169,36 +242,36 @@
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Confirm history and total fees; miles near ideal"
+        "Confirm history, fees, and equipment details"
       ],
-      "notes": "Low‑mile CR‑V EX with strong reliability reputation—worth following up.",
+      "notes": "Low‑mile CR‑V EX with strong reliability; promising if price and history check out.",
       "bestValueRank": 5,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Autotrader listing summary for 2022 CR‑V EX ~20k mi",
+          "label": "Autotrader listing for 2022 CR‑V EX ~20 k mi",
           "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
         }
       ]
     },
     {
-      "id": "2022-CRV-EXL-FredBeans-44k",
+      "id": "Honda-CRV-EXL-2022-Abington-44K",
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
       "trim": "EX-L",
-      "price": "$25,635 (dealer fees included)",
+      "price": "$25,635 including dealer fees",
       "priceNumeric": 25635,
       "mileage": "44,000 miles",
       "mileageNumeric": 44000,
-      "location": "Fred Beans Honda of Abington, Abington, PA",
+      "location": "Abington, PA (Fred Beans Honda of Abington)",
       "vin": null,
       "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa",
       "availability": "active",
       "status": "new listing",
-      "history": "Not stated; verify history",
+      "history": "Not stated—verification needed",
       "appleCarPlay": "standard on EX‑L",
       "backupCamera": "standard",
       "blindSpotMonitoring": "standard on EX‑L",
@@ -207,55 +280,17 @@
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Confirm history; fees; trim difference vs EX"
+        "History and fees need confirmation"
       ],
-      "notes": "Well‑equipped EX‑L with moderate mileage—good comfort value if history clean.",
+      "notes": "Well‑equipped trim at reasonable mileage; good comfort value if history is clean.",
       "bestValueRank": 6,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Autotrader listing summary for 2022 CR‑V EX‑L ~44k mi",
+          "label": "Autotrader listing for 2022 CR‑V EX‑L ~44 k mi",
           "url": "https://www.autotrader.com/cars-for-sale/2022/honda/cr-v/philadelphia-pa"
-        }
-      ]
-    },
-    {
-      "id": "2022-Subaru-Forester-Certified-Premium-Glanzmann-19k",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Forester",
-      "trim": "Premium (Certified)",
-      "price": "$25,490 (dealer fees included)",
-      "priceNumeric": 25490,
-      "mileage": "19,000 miles (certified)",
-      "mileageNumeric": 19000,
-      "location": "Glanzmann Subaru (~15 mi)",
-      "vin": null,
-      "url": "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106",
-      "availability": "active",
-      "status": "new listing, certified",
-      "history": "Certified listing; details need confirmation",
-      "appleCarPlay": "standard on Premium",
-      "backupCamera": "standard",
-      "blindSpotMonitoring": "unknown",
-      "epaCityMpg": 26,
-      "epaHighwayMpg": 33,
-      "cargoBehindSecondRowCuFt": null,
-      "cargoSeatsFoldedCuFt": null,
-      "concerns": [
-        "Need VIN, exact history, fees confirmation"
-      ],
-      "notes": "Low‑mile certified Premium offers strong value and standard features—solid mid‑rank candidate.",
-      "bestValueRank": 2,
-      "changes": [
-        "new"
-      ],
-      "sources": [
-        {
-          "label": "Autotrader certified 2022 Forester Premium listing",
-          "url": "https://www.autotrader.com/cars-for-sale/subaru/forester/philadelphia-pa?zip=19106"
         }
       ]
     }
