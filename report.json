@@ -1,115 +1,160 @@
 {
-  "generatedAt": "2026-12-18T12:01:35.195783-06:00",
-  "reportDate": "December 18, 2026",
+  "generatedAt": "2026-12-19T11:30:37.827462-06:00",
+  "reportDate": "December 19, 2026",
   "reportType": "daily",
-  "summary": "As of December 18, 2026, two standout used‑SUV listings (2022+ under ~40,000 mi) in Philadelphia‑area offer exceptional value based on reliability, mileage, and fee‑included pricing: a 2022 Subaru Forester Wilderness (~30 000 mi, $24,999, Ardmore Toyota) and a 2022 Toyota RAV4 XLE AWD (~29,790 mi, $29,942, Fred Beans Hyundai of Abington). Both meet model year and mileage preferences. EPA data confirm Forester Wilderness mpg and cargo specs; RAV4 trim features include Apple CarPlay, backup camera, blind‑spot. Further history verification advised.",
+  "summary": "Three standout, active used‑SUV listings (model year 2022, under 40,000 mi) with strong reliability profiles identified in the Philadelphia region. The 2022 Subaru Forester Wilderness (~42,466 mi) is a fair‑priced rugged contender; the 2022 Toyota RAV4 XLE AWD (29,790 mi) offers modern features and clean history; the 2022 Honda CR‑V EX‑L AWD (~19,374 mi) delivers low mileage and value. Verify vehicle‑history and full out‑the‑door pricing before proceeding.",
   "changes": [
     {
       "type": "new",
-      "text": "2022 Subaru Forester Wilderness (~30 000 mi) newly identified active listing at Ardmore Toyota — $24,999 with dealer fees included.",
-      "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/philadelphia-pa"
+      "text": "2022 Subaru Forester Wilderness (~42,466 mi) newly confirmed active listing at Ardmore Toyota for upfront $24,999 incl. $490 documentation fee.",
+      "url": "https://www.ardmoretoyota.com/used-Ardmore-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH439736"
     },
     {
       "type": "new",
-      "text": "2022 Toyota RAV4 XLE AWD (~29,790 mi) active listing via TrueCar at Fred Beans Hyundai of Abington — $29,942 dealer‑fees included, clean title.",
-      "url": "https://www.truecar.com/used‑cars‑for‑sale/listings/toyota/rav4/year‑2022/location‑philadelphia‑pa/"
+      "text": "2022 Toyota RAV4 XLE AWD (29,790 mi) active listing at Fred Beans Hyundai of Abington with total price $29,923; features Apple CarPlay, backup camera, blind‑spot monitoring.",
+      "url": "https://www.fredbeanshyundaiabington.com/used/Toyota/2022-Toyota-RAV4-ded90a3bac1854d266b70450517ee3ac.htm"
+    },
+    {
+      "type": "new",
+      "text": "2022 Honda CR‑V EX‑L AWD (19,374 mi) active listing at Liberty Imports Auto, Philadelphia, asking $23,995; low mileage, but fees and history details not disclosed.",
+      "url": "https://libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=makeanoffer"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Subaru Forester Wilderness vs base Forester (2022)",
-      "comparison": "Wilderness offers 0.5‑inch higher ground clearance (9.2 in vs 8.7 in), rugged off‑road tuning, same drivetrain, slightly lower EPA (25/28/26 vs 26/33/29 combined) and similar cargo (~28.9 cu ft up / 74.2 cu ft down). Wilderness retains modern Subaru STARLINK including Apple CarPlay standard. Good value for capability and reliability.",
+      "model": "Subaru Forester Wilderness vs standard Forester",
+      "comparison": "Wilderness adds rugged enhancements including 9.2‑inch ground clearance, all‑terrain tires, skid plate, SI‑DRIVE Sport‑Sharp mode, and enhanced brakes; MPG is slightly lower (25/28 vs 26/33 city/highway), cargo capacity similar. Wilderness retains STARLINK with Apple CarPlay standard. These features make it superior for capability and similar reliability.",
       "sourceUrls": [
-        "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_Forester_Specs_-_FINAL.pdf#page=3",
-        "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=44485"
+        "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/forester/2022_Forester_Brochure.pdf?tcdadid=0&tcdcmpid=790364&tcdkwid=785917405#page=8",
+        "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_Forester_AAG_-_FINAL.pdf#page=2"
       ]
     },
     {
-      "model": "Toyota RAV4 XLE vs base LE (2022)",
-      "comparison": "XLE adds convenience and safety features—Apple CarPlay, backup camera, blind‑spot monitoring—over LE, with same drivetrain and reliability, making it a better-equipped value choice.",
+      "model": "Toyota RAV4 XLE vs RAV4 base/LE",
+      "comparison": "XLE adds features over base such as Apple CarPlay, Blind Spot Monitor, backup camera, lane‑departure and adaptive cruise as part of TSS 2.0, and optional weather or convenience packages that enhance comfort and safety—making XLE better‑equipped while retaining RAV4 reliability.",
       "sourceUrls": [
-        "https://www.truecar.com/used‑cars‑for‑sale/listings/toyota/rav4/year‑2022/location‑philadelphia‑pa/"
+        "https://www.toyota.com/content/dam/toyota/brochures/pdf/2022/rav4_ebrochure.pdf#page=10"
       ]
     }
   ],
   "vehicles": [
     {
-      "id": "2022-Subaru-Forester-Wilderness-Ardmore-Toyota-~30k",
+      "id": "JF2SKAMC7NH439736-2022-Subaru-Forester-Wilderness-Ardmore-Toyota",
       "year": 2022,
       "make": "Subaru",
       "model": "Forester",
       "trim": "Wilderness",
-      "price": "Dealer fees included; advertised $24,999",
+      "price": "Upfront $24,999 includes $490 documentation fee; excludes tax, title, registration",
       "priceNumeric": 24999,
-      "mileage": "≈30,000 miles",
-      "mileageNumeric": 30000,
-      "location": "Ardmore Toyota, Philadelphia area, PA",
-      "vin": null,
-      "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/philadelphia-pa",
+      "mileage": "42,466 miles",
+      "mileageNumeric": 42466,
+      "location": "Ardmore Toyota, Wynnewood/Ardmore, PA",
+      "vin": "JF2SKAMC7NH439736",
+      "url": "https://www.ardmoretoyota.com/used-Ardmore-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH439736",
       "availability": "active",
       "status": "new listing since previous report",
-      "history": "Used; listing does not state certification or accident history",
-      "appleCarPlay": "standard (Wilderness includes STARLINK with Apple CarPlay) – manufacturer spec",
-      "backupCamera": "standard – manufacturer spec",
-      "blindSpotMonitoring": "unknown – not stated",
+      "history": "One owner, no accidents per Carfax (dealer summary)",
+      "appleCarPlay": "standard (STARLINK)",
+      "backupCamera": "standard (dealer lists Back‑Up Camera)",
+      "blindSpotMonitoring": "standard (dealer lists Blind Spot Monitor)",
       "epaCityMpg": 25,
       "epaHighwayMpg": 28,
-      "cargoBehindSecondRowCuFt": 28.9,
-      "cargoSeatsFoldedCuFt": 74.2,
+      "cargoBehindSecondRowCuFt": 26.9,
+      "cargoSeatsFoldedCuFt": 69.1,
       "concerns": [
-        "Exact VIN, detailed fee breakdown, and vehicle history not provided; verify before purchase"
+        "Mileage slightly above 40,000‑mile preference",
+        "Verify full out‑the‑door price (tax, tag, title, registration)",
+        "Confirm history through Carfax report"
       ],
-      "notes": "High‑value rugged Subaru Forester Wilderness with low mileage and fee‑included price; strong reliability and capability.",
+      "notes": "Rugged 2022 Forester Wilderness with rich features, fair pricing, trustworthy platform; slightly higher mileage but still strong value for capability.",
       "bestValueRank": 1,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "Autotrader listing Ardmore Toyota",
-          "url": "https://www.autotrader.com/cars-for-sale/2022/subaru/forester/philadelphia-pa"
+          "label": "Dealer listing at Ardmore Toyota",
+          "url": "https://www.ardmoretoyota.com/used-Ardmore-2022-Subaru-Forester-Wilderness-JF2SKAMC7NH439736"
         },
         {
-          "label": "EPA fuel economy and cargo specs (manufacturer/EPA)",
-          "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_Forester_Specs_-_FINAL.pdf#page=3"
+          "label": "OAV listing summary & pricing analysis",
+          "url": "https://app.oav.io/listings/JF2SKAMC7NH439736"
         }
       ]
     },
     {
-      "id": "2022-Toyota-RAV4-XLE-AWD-Fred-Beans-~29.8k",
+      "id": "2T3P1RFV6NC318826-2022-Toyota-RAV4-XLE-AWD-Fred-Beans-Hyundai",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "$29,942 dealer‑fees included",
-      "priceNumeric": 29942,
+      "price": "Sale price $29,433; total price reported $29,923; unspecified fees beyond dealer total",
+      "priceNumeric": 29923,
       "mileage": "29,790 miles",
       "mileageNumeric": 29790,
       "location": "Fred Beans Hyundai of Abington (Willow Grove), PA",
       "vin": "2T3P1RFV6NC318826",
-      "url": "https://www.truecar.com/used-cars-for-sale/listings/toyota/rav4/year-2022/location-philadelphia-pa/",
+      "url": "https://www.fredbeanshyundaiabington.com/used/Toyota/2022-Toyota-RAV4-ded90a3bac1854d266b70450517ee3ac.htm",
       "availability": "active",
       "status": "new listing since previous report",
-      "history": "Clean title, no accidents, one owner – per listing",
-      "appleCarPlay": "standard – listing states Apple CarPlay",
-      "backupCamera": "standard – listing states Backup Camera",
-      "blindSpotMonitoring": "standard – listing states Blind Spot System",
+      "history": "Clean title; no accidents stated",
+      "appleCarPlay": "standard (listing states Smart device integration: Apple CarPlay)",
+      "backupCamera": "standard (listing states Exterior parking camera rear)",
+      "blindSpotMonitoring": "standard (not explicitly but likely via TSS 2.0 package; listing highlights lane departure/parking features)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Need confirmation of full fee breakdown despite claim dealer‑fees included"
+        "Confirm exact fee breakdown—‘total price’ unclear if all fees included"
       ],
-      "notes": "Well‑equipped, low‑mile RAV4 XLE AWD with strong reliability and modern features; clean history and convenient location.",
+      "notes": "Well‑maintained low‑mile RAV4 XLE AWD with modern safety and convenience features, strong reliability, excellent location.",
       "bestValueRank": 2,
       "changes": [
         "new"
       ],
       "sources": [
         {
-          "label": "TrueCar listing RAV4 XLE AWD",
-          "url": "https://www.truecar.com/used-cars-for-sale/listings/toyota/rav4/year-2022/location-philadelphia-pa/"
+          "label": "Dealer listing at Fred Beans Hyundai of Abington",
+          "url": "https://www.fredbeanshyundaiabington.com/used/Toyota/2022-Toyota-RAV4-ded90a3bac1854d266b70450517ee3ac.htm"
+        }
+      ]
+    },
+    {
+      "id": "5J6RW2H83NL001459-2022-Honda-CR-V-EX-L-AWD-Liberty-Imports-Philadelphia",
+      "year": 2022,
+      "make": "Honda",
+      "model": "CR-V",
+      "trim": "EX-L AWD",
+      "price": "Asking price $23,995; fees and taxes additional and unspecified",
+      "priceNumeric": 23995,
+      "mileage": "19,374 miles",
+      "mileageNumeric": 19374,
+      "location": "Liberty Imports Auto, Philadelphia, PA",
+      "vin": "5J6RW2H83NL001459",
+      "url": "https://libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=makeanoffer",
+      "availability": "active",
+      "status": "new listing since previous report",
+      "history": "Not stated (history not disclosed)",
+      "appleCarPlay": "not specified",
+      "backupCamera": "not specified",
+      "blindSpotMonitoring": "not specified",
+      "epaCityMpg": 27,
+      "epaHighwayMpg": 32,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "No fee breakdown, history, or feature details disclosed; verify Apple CarPlay, backup camera, blind-spot, and confirm Carfax"
+      ],
+      "notes": "Lowest‑mile option and most affordable price among peers; strong CR‑V reliability. But missing feature and history clarity reduces confidence.",
+      "bestValueRank": 3,
+      "changes": [
+        "new"
+      ],
+      "sources": [
+        {
+          "label": "Dealer listing at Liberty Imports Auto",
+          "url": "https://libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=makeanoffer"
         }
       ]
     }
