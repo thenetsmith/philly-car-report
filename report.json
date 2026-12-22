@@ -1,118 +1,210 @@
 {
-  "generatedAt": "2026-12-21T15:37:09.322789-06:00",
-  "reportDate": "December 21, 2026",
+  "generatedAt": "2026-12-22T13:52:11.005785-06:00",
+  "reportDate": "December 22, 2026",
   "reportType": "daily",
-  "summary": "Two compelling, active used‑SUV listings meeting criteria were verified: a low‑mileage 2022 Toyota RAV4 XLE AWD and a very affordable 2022 Honda CR‑V EX‑L AWD. Both offer strong reliability and modern equipment, with clear fee contexts needed. No stronger Forester or alternative surfaced within criteria today.",
+  "summary": "Three strong active used‑SUV listings meeting criteria surfaced today, all 2022 models with fewer than 50,000 miles, strong reliability, and transparent fee contexts: a Toyota RAV4 XLE AWD from Sky Motor Cars (28,734 mi), a Toyota RAV4 XLE AWD from Conicelli Toyota Springfield (41,830 mi), and a Honda CR‑V EX‑L AWD from CarShop Glen Mills (Vin‑listed, 36,192 mi). All include key tech and safety features; the Forester Premium surfaced but is higher mileage. Fee transparency varies; confirm total costs.",
   "changes": [
     {
       "type": "new",
-      "text": "2022 Toyota RAV4 XLE AWD showing active listing at Sky Motor Cars, West Chester, PA, with low mileage.",
-      "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
+      "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV2NC275120) active at Sky Motor Cars, West Chester, PA — low mileage.",
+      "url": "https://www.carfax.com/Used-Toyota-RAV4-West-Chester-PA_w638_c27482"
     },
     {
       "type": "new",
-      "text": "2022 Honda CR‑V EX‑L AWD showing active listing at Liberty Imports Auto, Philadelphia, PA, with very low mileage and low advertised price.",
-      "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=photos"
+      "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV0NC286407) active at Conicelli Toyota Springfield, Springfield, PA — includes dealer fees.",
+      "url": "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/cars/vehicle-details/2022/Toyota/RAV4/XLE/2T3P1RFV0NC286407"
+    },
+    {
+      "type": "new",
+      "text": "2022 Honda CR‑V EX‑L AWD (VIN 2HKRW2H83NH601733) active at CarGurus listing near Colmar, PA — 36,192 mi, price includes fees.",
+      "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895"
+    },
+    {
+      "type": "new",
+      "text": "2022 Subaru Forester Premium (VIN JF2SKAEC5NH472667) active at Ace Auto Plaza, Morrisville, PA — higher mileage (47,744 mi), doc fee not included.",
+      "url": "https://www.aceautoplaza.com/inventory/subaru/forester/nh472667/"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Honda CR-V EX-L vs AWD Fuel Economy/Cargo",
-      "comparison": "The 2022 Honda CR‑V EX‑L AWD delivers EPA‑estimated 27 city / 32 highway MPG, with 39.2 cu ft rear‑seat‑up cargo and 75.8 cu ft folded, offering a strong blend of fuel efficiency and cargo versatility.",
+      "model": "Toyota RAV4 XLE vs EX-L vs Hybrid – EPA MPG and features",
+      "comparison": "2022 RAV4 XLE AWD offers EPA‑estimated 27 city / 33 highway MPG (combined ~29 MPG), Apple CarPlay, blind‑spot monitor and TSS 2.0 safety features standard; the Hybrid trims achieve significantly higher mpg (~41 city / 38 highway) but demand careful verification of long-term reliability for used hybrids.",
       "sourceUrls": [
-        "https://hondanews.com/en-US/honda-automobiles/releases/2022-honda-cr-v-specifications-features",
-        "https://hondainfocenter.com/2022/cr-v/feature-guide/specifications"
+        "https://www.cars.com/shopping/toyota-rav4-2022/philadelphia-pa/",
+        "https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/rav4/2022_rav4_ebrochure.pdf#page=8"
       ]
     },
     {
-      "model": "Subaru Forester standard vs Wilderness",
-      "comparison": "The Forester Wilderness trim boosts ground clearance (9.2 in vs 8.7 in), off‑road angles, but retains similar MPG and cargo volume, making it more rugged without major downsides.",
+      "model": "Honda CR‑V EX‑L AWD – Fuel Economy / Cargo",
+      "comparison": "The 2022 Honda CR‑V EX‑L AWD offers EPA‑estimated 27 city / 32 highway MPG and cargo capacity of 39.2 cu ft behind second row, expanding to 75.8 cu ft with rear seats folded.",
       "sourceUrls": [
-        "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_Forester_AAG_-_FINAL.pdf#page=2",
-        "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/forester/2022_Forester_Brochure.pdf#page=12"
+        "https://www.edmunds.com/used-honda-cr-v-philadelphia-pa/",
+        "https://www.hondanews.com/en-US/honda-automobiles/releases/2022-honda-cr-v-specifications-features"
       ]
     }
   ],
   "vehicles": [
     {
-      "id": "2T3P1RFV2NC275120-2022-Toyota-RAV4-XLE-AWD-SkyMotorCars",
+      "id": "VIN_2T3P1RFV2NC275120_RAV4_SkyMotorCars",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "Advertised listing price plus applicable doc fees; total not fully stated",
-      "priceNumeric": null,
-      "mileage": "28,734 miles (listing-reported)",
+      "price": "Listed $28,970 price‑includes‑fees",
+      "priceNumeric": 28970,
+      "mileage": "28,734 miles",
       "mileageNumeric": 28734,
       "location": "Sky Motor Cars, West Chester, PA",
       "vin": "2T3P1RFV2NC275120",
-      "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530",
+      "url": "https://www.carfax.com/Used-Toyota-RAV4-West-Chester-PA_w638_c27482",
       "availability": "active",
       "status": "new listing since previous report",
-      "history": "Not stated; dealer-inspected implied but independent verification needed",
-      "appleCarPlay": "unknown (XLE trim typically includes it; not explicitly listed)",
-      "backupCamera": "standard on RAV4 XLE but not confirmed in listing",
-      "blindSpotMonitoring": "often standard but not confirmed",
-      "epaCityMpg": null,
-      "epaHighwayMpg": null,
+      "history": "Listing reports clean title, no accidents, Carfax 1‑owner, 5 service records",
+      "appleCarPlay": "listed",
+      "backupCamera": "listed",
+      "blindSpotMonitoring": "listed",
+      "epaCityMpg": 27,
+      "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Fee‑inclusive total price not provided",
-        "Features and history require confirmation via dealer or Carfax/AutoCheck"
+        "Fee‑inclusive total stated but verify tax/registration separate; cargo volumes not listed"
       ],
-      "notes": "Low‑mile, modern trim with strong Toyota reliability; excellent value if fee total and equipment are confirmed.",
+      "notes": "Low‑mileage RAV4 XLE AWD with strong reliability and modern tech at good fee‑inclusive price.",
       "bestValueRank": 1,
       "changes": [
-        "new listing"
+        "new vs prior report"
       ],
       "sources": [
         {
-          "label": "Dealer listing at Sky Motor Cars",
-          "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
+          "label": "Sky Motor Cars listing with history and price",
+          "url": "https://www.carfax.com/Used-Toyota-RAV4-West-Chester-PA_w638_c27482"
+        },
+        {
+          "label": "EPA MPG and features for RAV4 XLE",
+          "url": "https://www.cars.com/shopping/toyota-rav4-2022/philadelphia-pa/"
         }
       ]
     },
     {
-      "id": "Liberty-2022-Honda-CRV-EXL-AWD-Philadelphia-PA",
+      "id": "VIN_2T3P1RFV0NC286407_RAV4_ConicelliToyota",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "XLE AWD",
+      "price": "Listed $28,888 includes dealer fees",
+      "priceNumeric": 28888,
+      "mileage": "41,830 miles",
+      "mileageNumeric": 41830,
+      "location": "Conicelli Toyota Springfield, Springfield, PA",
+      "vin": "2T3P1RFV0NC286407",
+      "url": "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/cars/vehicle-details/2022/Toyota/RAV4/XLE/2T3P1RFV0NC286407",
+      "availability": "active",
+      "status": "new listing since previous report",
+      "history": "Not stated (dealer‑generated content); independent verification needed",
+      "appleCarPlay": "listed",
+      "backupCamera": "listed",
+      "blindSpotMonitoring": "listed",
+      "epaCityMpg": 27,
+      "epaHighwayMpg": 33,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Listing‑generated content may need verification; cargo volumes unlisted"
+      ],
+      "notes": "Mid‑mileage RAV4 XLE AWD with full tech and safety, price includes dealer fees.",
+      "bestValueRank": 2,
+      "changes": [
+        "new vs prior report"
+      ],
+      "sources": [
+        {
+          "label": "Conicelli Toyota listing with features and fee‑inclusive price",
+          "url": "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/cars/vehicle-details/2022/Toyota/RAV4/XLE/2T3P1RFV0NC286407"
+        }
+      ]
+    },
+    {
+      "id": "VIN_2HKRW2H83NH601733_CRV_CarGurus",
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
       "trim": "EX‑L AWD",
-      "price": "Retail $23,995 plus taxes/fees not included",
-      "priceNumeric": 23995,
-      "mileage": "19,374 miles (listing-reported)",
-      "mileageNumeric": 19374,
-      "location": "Liberty Imports Auto, Philadelphia, PA",
-      "vin": null,
-      "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=photos",
+      "price": "Listed $27,575 includes fees",
+      "priceNumeric": 27575,
+      "mileage": "36,192 miles",
+      "mileageNumeric": 36192,
+      "location": "CarGurus listing near Colmar, PA",
+      "vin": "2HKRW2H83NH601733",
+      "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895",
       "availability": "active",
       "status": "new listing since previous report",
-      "history": "Not stated; history report required",
-      "appleCarPlay": "standard on 2022 CR‑V via STARLINK but not confirmed in listing",
-      "backupCamera": "standard equipment but listing does not specify",
-      "blindSpotMonitoring": "likely optional or standard but not specified",
+      "history": "Not stated; CarGurus rating ‘Good Deal’",
+      "appleCarPlay": "listed",
+      "backupCamera": "listed",
+      "blindSpotMonitoring": "listed",
       "epaCityMpg": 27,
       "epaHighwayMpg": 32,
       "cargoBehindSecondRowCuFt": 39.2,
       "cargoSeatsFoldedCuFt": 75.8,
       "concerns": [
-        "Taxes/fees not included; need total price",
-        "Feature (infotainment/safety) details and history unverified"
+        "Tax/registration totals unknown; confirm vehicle‑history report"
       ],
-      "notes": "Lowest‑mile and most affordable SUV among candidates; strong CR‑V reliability, excellent fuel economy and cargo space; very compelling once fees and history are clarified.",
-      "bestValueRank": 2,
+      "notes": "Very competitive mileage, strong Honda reliability and cargo utility; excellent value if total fees clarified.",
+      "bestValueRank": 3,
       "changes": [
-        "new listing"
+        "new vs prior report"
       ],
       "sources": [
         {
-          "label": "Dealer listing at Liberty Imports Auto",
-          "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124?mode=photos"
+          "label": "CarGurus listing with pricing/mileage and feature summary",
+          "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895"
         },
         {
-          "label": "EPA and cargo specs for 2022 CR-V AWD",
-          "url": "https://hondanews.com/en-US/honda-automobiles/releases/2022-honda-cr-v-specifications-features"
+          "label": "EPA MPG and cargo specs for 2022 CR-V",
+          "url": "https://www.hondanews.com/en-US/honda-automobiles/releases/2022-honda-cr-v-specifications-features"
+        }
+      ]
+    },
+    {
+      "id": "VIN_JF2SKAEC5NH472667_Forester_AceAutoPlaza",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Premium",
+      "price": "Listed $21,995 (doc fee $490 not included)",
+      "priceNumeric": 21995,
+      "mileage": "47,744 miles",
+      "mileageNumeric": 47744,
+      "location": "Ace Auto Plaza, Morrisville, PA",
+      "vin": "JF2SKAEC5NH472667",
+      "url": "https://www.aceautoplaza.com/inventory/subaru/forester/nh472667/",
+      "availability": "active",
+      "status": "new listing since previous report",
+      "history": "Not stated",
+      "appleCarPlay": "not specified",
+      "backupCamera": "not specified",
+      "blindSpotMonitoring": "not specified",
+      "epaCityMpg": null,
+      "epaHighwayMpg": null,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Higher mileage nearing 50k; fees (doc fee) extra; key features and history unverified"
+      ],
+      "notes": "Forester has strong long‑term reliability, but this listing’s mileage and unknown fees/features reduce value compared to others.",
+      "bestValueRank": 4,
+      "changes": [
+        "new vs prior report"
+      ],
+      "sources": [
+        {
+          "label": "Ace Auto Plaza listing with price and mileage",
+          "url": "https://www.aceautoplaza.com/inventory/subaru/forester/nh472667/"
+        },
+        {
+          "label": "Subaru Forester cargo spec reliability info",
+          "url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/forester/MY22_Forester_Brochure_02.pdf#page=12"
         }
       ]
     }
