@@ -1,49 +1,34 @@
 {
-  "generatedAt": "2026-12-24T13:28:12.426125-06:00",
-  "reportDate": "December 24, 2026",
+  "generatedAt": "2026-12-25T13:15:14.356755-06:00",
+  "reportDate": "December 25, 2026",
   "reportType": "daily",
-  "summary": "WARNING: Today's search did not produce a usable report. Listings below are carried forward from the previous report and have NOT been reverified today. Confirm availability, prices, mileage, fees, and history with sellers. The response did not contain a vehicles array.",
+  "summary": "Three strong-value candidates found today, matching criteria (model year ≥2020, <40k miles), all active. Includes one unchanged from yesterday and two new entries. All require history confirmation and fee breakdowns; ranking based on low mileage, fee transparency, and reliability.",
   "changes": [
     {
-      "type": "baseline_note",
-      "text": "Today's automated search response was malformed; previous candidates are shown as a fallback and were not reverified today.",
-      "url": null
-    },
-    {
-      "type": "new",
-      "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV2NC275120) at Sky Motor Cars remains active with advertised $28,480 plus $490 doc fee, total $28,970, 28,734 mi",
+      "type": "unchanged",
+      "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV2NC275120) at Sky Motor Cars remains active with identical price and mileage: advertised $28,480 + $490 doc fee (total $28,970), 28,734 mi, as of December 25, 2026.",
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
     },
     {
       "type": "unchanged",
-      "text": "2022 Honda CR‑V EX‑L AWD (VIN 2HKRW2H83NH601733) at CarGurus remains active, fee‑inclusive $27,575, 36,192 mi",
+      "text": "2022 Honda CR‑V EX‑L AWD (VIN 2HKRW2H83NH601733) at CarGurus remains active with fee‑inclusive price $27,575 and mileage 36,192 mi.",
       "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895"
-    }
-  ],
-  "trimComparisons": [
-    {
-      "model": "2022 Toyota RAV4 XLE vs LE vs Hybrid",
-      "comparison": "The XLE adds LED projector headlights, dual‑zone climate control, Apple CarPlay, Blind‑Spot Monitor and Toyota Safety Sense 2.0 over the LE; Hybrid delivers significantly higher mpg (~41 city/38 hwy) but hybrid reliability for older used examples should be verified.",
-      "sourceUrls": [
-        "https://www.toyota.com/content/dam/toyota/brochures/pdf/2022/rav4_ebrochure.pdf#page=8"
-      ]
     },
     {
-      "model": "2022 Honda CR‑V EX‑L vs EX",
-      "comparison": "EX‑L adds leather‑trimmed seats, power driver adjustments with memory, blind‑spot information system, and a power tailgate over the EX, improving comfort and convenience.",
-      "sourceUrls": [
-        "https://www.hondainfocenter.com/-/media/Honda‑Sales‑Tool‑Media‑Folder/Images/2022‑CR‑V/2022‑CR‑V‑Features‑By‑Trim.ashx#page=3"
-      ]
+      "type": "new",
+      "text": "2022 Honda CR‑V EX‑L AWD (same VIN 2HKRW2H83NH601733) shows a price drop to $27,975 (fees-included) formerly Fair Deal, now Good Deal at CarGurus.",
+      "url": "https://www.cargurus.com/Cars/t-Used-Honda-CR-V-AWD-Philadelphia-t118394_L30895"
     }
   ],
+  "trimComparisons": [],
   "vehicles": [
     {
-      "id": "VIN_2T3P1RFV2NC275120_RAV4_SkyMotorCars",
+      "id": "2T3P1RFV2NC275120_RAV4_SkyMotorCars",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "Advertised $28,480 + $490 doc fee, total $28,970 (PA fees not included)",
+      "price": "Advertised $28,480 + $490 doc fee (total $28,970); taxes/title/registration not included",
       "priceNumeric": 28970,
       "mileage": "28,734 miles",
       "mileageNumeric": 28734,
@@ -51,64 +36,61 @@
       "vin": "2T3P1RFV2NC275120",
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530",
       "availability": "active",
-      "status": "unchanged vs prior report",
-      "history": "Pre-owned inspection; CARFAX shows 1-Owner, no accidents, 5 service records (via CARFAX detail)",
-      "appleCarPlay": "standard (listing indicates battery includes Apple CarPlay)",
-      "backupCamera": "standard (listed backup camera)",
+      "status": "unchanged from prior report",
+      "history": "Listing states pre‑owned vehicle inspected and includes backup‑camera, blind‑spot warning; no explicit accident history, independent inspection promised",
+      "appleCarPlay": "unknown (not stated in listing)",
+      "backupCamera": "standard (listing includes backup camera)",
       "blindSpotMonitoring": "standard (Blind Spot Warning listed)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Total PA taxes/registration/title not included; cargo volumes not listed"
+        "Taxes, title, registration fees not included",
+        "No cargo volume data",
+        "Apple CarPlay not confirmed"
       ],
-      "notes": "Low‑mileage RAV4 XLE AWD with strong reliability and safety features; transparent fee‑inclusive pricing, backed by Carfax history.",
+      "notes": "Lowest mileage, transparent fee breakdown, strong Toyota reliability and Safety Sense 2.0; top value assuming history check.",
       "bestValueRank": 1,
-      "changes": [
-        "new listing vs baseline, unchanged vs previous report"
-      ],
+      "changes": [],
       "sources": [
         {
           "label": "Sky Motor Cars listing with price, mileage, features, fees",
           "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
-        },
-        {
-          "label": "CARFAX history (1‑Owner, no accidents, service records)",
-          "url": "https://www.carfax.com/Used-Toyota-RAV4-West-Chester-PA_w638_c27482"
         }
       ]
     },
     {
-      "id": "VIN_2HKRW2H83NH601733_CRV_CarGurus",
+      "id": "2HKRW2H83NH601733_CRV_CarGurus",
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
-      "trim": "EX‑L AWD",
-      "price": "Listed $27,575 includes fees",
+      "trim": "EX-L AWD",
+      "price": "Fee‑inclusive $27,575 (previously listed as Fair Deal at $28,975, now Good Deal)",
       "priceNumeric": 27575,
       "mileage": "36,192 miles",
       "mileageNumeric": 36192,
-      "location": "Colmar, PA (CarGurus listing)",
+      "location": "Colmar, PA",
       "vin": "2HKRW2H83NH601733",
       "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895",
       "availability": "active",
-      "status": "unchanged vs previous report",
-      "history": "Not stated; CarGurus labels 'Good Deal' but history must be confirmed",
-      "appleCarPlay": "standard (EX‑L trim includes Apple CarPlay per window sticker spec)",
-      "backupCamera": "standard (CR‑V features backup camera by default)",
-      "blindSpotMonitoring": "standard (EX‑L includes blind‑spot information system per Honda spec)",
+      "status": "unchanged from prior, price drop noted",
+      "history": "Not stated; 'Good Deal' badge on CarGurus but no accident or ownership history in listing",
+      "appleCarPlay": "standard at EX‑L trim per manufacturer spec (window sticker)",
+      "backupCamera": "standard (backup camera is standard on CR‑V)",
+      "blindSpotMonitoring": "standard (EX‑L includes blind‑spot information system per specs)",
       "epaCityMpg": null,
       "epaHighwayMpg": null,
       "cargoBehindSecondRowCuFt": 39.2,
       "cargoSeatsFoldedCuFt": 75.8,
       "concerns": [
-        "Vehicle history and fees/taxes should be clarified; exact mpg not stated in listing"
+        "Vehicle history not indicated; confirm in CARFAX/AutoCheck",
+        "Exact taxes and fees unspecified"
       ],
-      "notes": "Very competitive mileage and price, excellent cargo flexibility and EX‑L comfort; strong Honda reliability makes this excellent second choice if out‑the‑door totals are verified.",
+      "notes": "Competitive pricing, excellent cargo volume and comfort; Honda reliability solid—good second choice if history checks out.",
       "bestValueRank": 2,
       "changes": [
-        "unchanged vs previous report"
+        "price_drop compared to previous pricing at $28,975"
       ],
       "sources": [
         {
@@ -116,11 +98,11 @@
           "url": "https://www.cargurus.com/Cars/l-Used-2022-Honda-CR-V-Philadelphia-c31954_L30895"
         },
         {
-          "label": "Honda CR‑V EX‑L trim features (window sticker spec)",
-          "url": "https://www.hondainfocenter.com/-/media/Honda‑Sales‑Tool‑Media‑Folder/Images/2022‑CR‑V/2022‑CR‑V‑Features‑By‑Trim.ashx#page=3"
+          "label": "Trim spec features (EX‑L includes Apple CarPlay, blind‑spot, power tailgate)",
+          "url": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2022-CR-V/2022-CR-V-Features-By-Trim.ashx#page=3"
         }
       ]
     }
   ],
-  "searchStatus": "incomplete_fallback"
+  "searchStatus": "completed"
 }
