@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-27T12:25:01.766864-06:00",
-  "reportDate": "December 27, 2026",
+  "generatedAt": "2026-12-28T17:17:51.225493-06:00",
+  "reportDate": "December 28, 2026",
   "reportType": "daily",
-  "summary": "Three strong-value used‑SUV candidates found (2022 Toyota RAV4 XLE AWD, 2022 Honda CR‑V EX‑L AWD, and 2022 Honda CR‑V EX‑L AWD at significantly lower mileage). All are model year 2020+ and under 40,000 mi. Each requires confirmation of history and fee details.",
+  "summary": "WARNING: Today's search did not produce a usable report. Listings below are carried forward from the previous report and have NOT been reverified today. Confirm availability, prices, mileage, fees, and history with sellers. The response did not contain a vehicles array.",
   "changes": [
+    {
+      "type": "baseline_note",
+      "text": "Today's automated search response was malformed; previous candidates are shown as a fallback and were not reverified today.",
+      "url": null
+    },
     {
       "type": "unchanged",
       "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV2NC275120) at Sky Motor Cars remains active with identical mileage (28,734 mi) and total price $28,970 including $490 doc fee.",
@@ -112,5 +117,5 @@
       ]
     }
   ],
-  "searchStatus": "completed"
+  "searchStatus": "incomplete_fallback"
 }
