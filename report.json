@@ -1,44 +1,50 @@
 {
-  "generatedAt": "2026-12-28T17:17:51.225493-06:00",
-  "reportDate": "December 28, 2026",
+  "generatedAt": "2026-12-29T14:41:49.839395-06:00",
+  "reportDate": "December 29, 2026",
   "reportType": "daily",
-  "summary": "WARNING: Today's search did not produce a usable report. Listings below are carried forward from the previous report and have NOT been reverified today. Confirm availability, prices, mileage, fees, and history with sellers. The response did not contain a vehicles array.",
+  "summary": "Two strongest viable candidates: a 2022 Toyota RAV4 XLE AWD (Sky Motor Cars) and a 2022 Honda CR‑V EX‑L AWD (Liberty Imports Auto). Both under 40k miles, well-equipped, strong reliability. The CR‑V has lowest mileage and price but its listing may have been removed recently—availability uncertain. Confirm history and current status before proceeding.",
   "changes": [
     {
-      "type": "baseline_note",
-      "text": "Today's automated search response was malformed; previous candidates are shown as a fallback and were not reverified today.",
-      "url": null
-    },
-    {
       "type": "unchanged",
-      "text": "2022 Toyota RAV4 XLE AWD (VIN 2T3P1RFV2NC275120) at Sky Motor Cars remains active with identical mileage (28,734 mi) and total price $28,970 including $490 doc fee.",
+      "text": "2022 Toyota RAV4 XLE AWD at Sky Motor Cars remains active with 28,734 mi and total price $28,470 including $490 doc fee.",
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
     },
     {
       "type": "new",
-      "text": "2022 Honda CR‑V EX‑L AWD (VIN 5J6RW2H83NL001459) at Liberty Imports Auto appears new compared to prior baseline/previous report, with low mileage (19,374 mi) and asking price $23,995 (fees excluded).",
+      "text": "2022 Honda CR‑V EX‑L AWD at Liberty Imports Auto appears new compared to baseline, 19,374 mi and asking price $23,995 (fees not included); active as of ~4 weeks ago.",
       "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124"
+    },
+    {
+      "type": "sold_unavailable",
+      "text": "The 2022 Honda CR‑V EX‑L AWD (VIN 5J6RW2H83NL001459) appears to have been removed from listings recently, raising availability uncertainty.",
+      "url": "https://vehisales.com/vehicle/2022-Honda-CR-V-EX-L-5J6RW2H83NL001459"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Honda CR‑V EX‑L features vs lower trims",
-      "comparison": "EX‑L trim includes leather‑trimmed seats, heated steering wheel, power front seats, automatic‑dimming rearview mirror, LED headlights, Real Time AWD with Intelligent Control, Apple CarPlay integration.",
+      "model": "Toyota RAV4 XLE vs base LE",
+      "comparison": "XLE includes dual-zone automatic climate control, power driver’s seat with lumbar, blind spot warning, roof rails, and automatic high beams which are not standard on the base LE.",
       "sourceUrls": [
-        "https://direct-green.hondacertified.com.b2cdns.honda.com/-/media/honda-certified/PDF/model-library/cr-v/2022-CR-V-Features-By-Trim.pdf#page=3",
-        "https://monroneylabels.com/cars/13282947-2022-honda-cr-v/window_sticker.pdf?cfl=3493898438#page=1"
+        "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
+      ]
+    },
+    {
+      "model": "Honda CR‑V EX‑L vs lower trims",
+      "comparison": "EX‑L adds leather interior, heated front seats, blind spot monitor, sunroof, adaptive cruise — significantly more comfort/safety than lower trims.",
+      "sourceUrls": [
+        "https://www.capitalone.com/cars/vehicle-details/2022/Honda/CR-V/EX-L/5J6RW2H83NL001459"
       ]
     }
   ],
   "vehicles": [
     {
-      "id": "2T3P1RFV2NC275120_RAV4_SkyMotorCars",
+      "id": "2T3P1RFV2NC275120_RAV4_XLE",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "Advertised $28,480 + $490 doc fee = $28,970 total (taxes/title/registration not included)",
-      "priceNumeric": 28970,
+      "price": "Advertised $27,980 + $490 doc fee = $28,470 total (taxes/title/registration extra)",
+      "priceNumeric": 28470,
       "mileage": "28,734 miles",
       "mileageNumeric": 28734,
       "location": "Sky Motor Cars, West Chester, PA",
@@ -46,76 +52,74 @@
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530",
       "availability": "active",
       "status": "unchanged from prior report",
-      "history": "Listing reports independent PA state inspection; AutoCheck history (no accidents, 1 owner, clean title) per Cars.com summary.",
-      "appleCarPlay": "standard (Apple CarPlay listed on feature section) ",
-      "backupCamera": "standard (back‑up camera listed)",
+      "history": "Listing reports independent PA state inspection; no certification or accident info provided",
+      "appleCarPlay": "unknown (not stated in listing)",
+      "backupCamera": "standard (backup camera listed) ",
       "blindSpotMonitoring": "standard (Blind Spot Warning listed)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Taxes/title/registration not included",
-        "Cargo capacity data not provided"
+        "Taxes/title/registration not included; verify final out‑the‑door price",
+        "Cargo capacity figures not provided in listing",
+        "Apple CarPlay not confirmed"
       ],
-      "notes": "Lowest‑mileage RAV4 in pool, well‑equipped XLE trim, strong reliability and clean history—best value if verified.",
+      "notes": "Lowest‑mileage RAV4 in the pool, well‑equipped XLE trim with blind‑spot and safety tech, strong reliability; best value if verified.",
       "bestValueRank": 1,
       "changes": [],
       "sources": [
         {
-          "label": "Dealer listing with price, mileage, features, fee breakdown",
+          "label": "Dealer listing with equipment, mileage, price",
           "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
-        },
-        {
-          "label": "Cars.com summary with history and features",
-          "url": "https://www.cars.com/shopping/toyota-rav4-2022/philadelphia-pa/"
         }
       ]
     },
     {
-      "id": "5J6RW2H83NL001459_CRV_LibertyImports",
+      "id": "5J6RW2H83NL001459_CRV_EXL",
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
-      "trim": "EX‑L AWD",
-      "price": "Retail $23,995 (fees not included; may require Tier‑1 or cash‑down qualification)",
+      "trim": "EX-L AWD",
+      "price": "Retail $23,995 (fees not included; advertised price may require Tier‑1 credit / down payment)",
       "priceNumeric": 23995,
       "mileage": "19,374 miles",
       "mileageNumeric": 19374,
       "location": "Liberty Imports Auto, Philadelphia, PA",
       "vin": "5J6RW2H83NL001459",
       "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124",
-      "availability": "active",
-      "status": "new listing (not in baseline or prior report)",
-      "history": "Not stated in listing; needs CARFAX/AutoCheck review",
-      "appleCarPlay": "likely standard on EX‑L per manufacturer specs, though not listed explicitly",
-      "backupCamera": "not listed explicitly (backup camera standard on CR‑V)",
-      "blindSpotMonitoring": "not listed explicitly",
+      "availability": "unclear (listing removed recently)",
+      "status": "new listing vs baseline, but may be unavailable now",
+      "history": "Not stated in listing; needs CARFAX/AutoCheck",
+      "appleCarPlay": "likely standard on EX‑L per Capital One spec sheet, though not explicitly listed",
+      "backupCamera": "standard (Back‑Up Camera listed)",
+      "blindSpotMonitoring": "standard (Blind Spot Monitor listed)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 32,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Fees, taxes, registration not included; price may depend on credit down payment",
-        "History not provided",
-        "Equipment not fully detailed"
+        "Availability uncertain; listing appears removed from aggregation sites",
+        "Fees, taxes, registration not included; advertised price may require qualifications",
+        "Vehicle history not provided"
       ],
-      "notes": "Very low mileage and significantly lower price; EX‑L trim likely includes premium comfort/safety but confirm details. Strong candidate if history and fee inclusions are verified.",
+      "notes": "Very low mileage and significantly lower price for EX‑L trim. If availability and history check out, excellent value #2.",
       "bestValueRank": 2,
       "changes": [
-        "new compared to baseline/previous report"
+        "new listing vs baseline/previous report",
+        "listing removal indicates possible sale or stale status"
       ],
       "sources": [
         {
-          "label": "Dealer listing with price, mileage, VIN, EPA mpg",
+          "label": "Dealer listing with specs, price, mpg",
           "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124"
         },
         {
-          "label": "Capital One summary showing mpg and VIN",
-          "url": "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/cars/vehicle-details/2022/Honda/CR-V/EX-L/5J6RW2H83NL001459"
+          "label": "VehiSales capture showing listing removed",
+          "url": "https://vehisales.com/vehicle/2022-Honda-CR-V-EX-L-5J6RW2H83NL001459"
         }
       ]
     }
   ],
-  "searchStatus": "incomplete_fallback"
+  "searchStatus": "completed"
 }
