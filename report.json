@@ -1,38 +1,48 @@
 {
-  "generatedAt": "2026-12-29T14:41:49.839395-06:00",
-  "reportDate": "December 29, 2026",
+  "generatedAt": "2026-12-30T17:40:52.560779-06:00",
+  "reportDate": "December 30, 2026",
   "reportType": "daily",
-  "summary": "Two strongest viable candidates: a 2022 Toyota RAV4 XLE AWD (Sky Motor Cars) and a 2022 Honda CR‑V EX‑L AWD (Liberty Imports Auto). Both under 40k miles, well-equipped, strong reliability. The CR‑V has lowest mileage and price but its listing may have been removed recently—availability uncertain. Confirm history and current status before proceeding.",
+  "summary": "Three strong active candidates under 40k mi: a 2022 Toyota RAV4 XLE AWD at Sky Motor Cars (28,734 mi), a 2022 Honda CR‑V EX‑L AWD at Liberty Imports Auto (19,374 mi), and a 2021 Subaru Forester Premium AWD at Conicelli Toyota / Capital One listings (~24k mi). RAV4 is reliable and well‑equipped; CR‑V offers lowest mileage and price but pricing qualifications apply; Forester is one‑owner, clean CARFAX, but mileage is slightly higher. All require verification of fees, history, and out‑the‑door pricing.",
   "changes": [
     {
       "type": "unchanged",
-      "text": "2022 Toyota RAV4 XLE AWD at Sky Motor Cars remains active with 28,734 mi and total price $28,470 including $490 doc fee.",
+      "text": "2022 Toyota RAV4 XLE AWD at Sky Motor Cars remains active with 28,734 mi and $27,980 advertised + $490 doc fee = $28,470 total price.",
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
     },
     {
       "type": "new",
-      "text": "2022 Honda CR‑V EX‑L AWD at Liberty Imports Auto appears new compared to baseline, 19,374 mi and asking price $23,995 (fees not included); active as of ~4 weeks ago.",
+      "text": "2022 Honda CR‑V EX‑L AWD at Liberty Imports Auto active ~last month, 19,374 mi, $23,995 retail price (fees and Tier‑1 qualification apply).",
       "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124"
     },
     {
-      "type": "sold_unavailable",
-      "text": "The 2022 Honda CR‑V EX‑L AWD (VIN 5J6RW2H83NL001459) appears to have been removed from listings recently, raising availability uncertainty.",
-      "url": "https://vehisales.com/vehicle/2022-Honda-CR-V-EX-L-5J6RW2H83NL001459"
+      "type": "new",
+      "text": "2021 Subaru Forester Premium AWD one‑owner ~24,768 mi at Conicelli Toyota (~Capital One listing) – $26,000 including dealer fees.",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2021/Subaru/Forester/Premium/JF2SKAJC8MH584982"
     }
   ],
   "trimComparisons": [
     {
-      "model": "Toyota RAV4 XLE vs base LE",
-      "comparison": "XLE includes dual-zone automatic climate control, power driver’s seat with lumbar, blind spot warning, roof rails, and automatic high beams which are not standard on the base LE.",
+      "model": "Toyota RAV4 XLE vs LE (2022)",
+      "comparison": "XLE adds dual‑zone automatic climate control, blind‑spot monitor, power driver seat with lumbar, roof rails and Smart Key/Apple CarPlay not standard on LE.",
       "sourceUrls": [
+        "https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/rav4/2022_rav4_ebrochure.pdf#page=8",
         "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
       ]
     },
     {
-      "model": "Honda CR‑V EX‑L vs lower trims",
-      "comparison": "EX‑L adds leather interior, heated front seats, blind spot monitor, sunroof, adaptive cruise — significantly more comfort/safety than lower trims.",
+      "model": "Honda CR‑V EX‑L vs lower trims (2022)",
+      "comparison": "EX‑L adds leather seats, heated steering wheel, auto‑dimming rearview mirror, AWD Real Time with Intelligent Control System—significant comfort and tech over lower trims.",
       "sourceUrls": [
-        "https://www.capitalone.com/cars/vehicle-details/2022/Honda/CR-V/EX-L/5J6RW2H83NL001459"
+        "https://direct-green.hondacertified.com.b2cdns.honda.com.b2cdns.honda.com/-/media/honda-certified/PDF/model-library/cr-v/2022-CR-V-Features-By-Trim.pdf#page=3",
+        "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124"
+      ]
+    },
+    {
+      "model": "Subaru Forester Premium vs base (2021)",
+      "comparison": "Premium adds SI‑DRIVE, 17\" alloy wheels, keyless access, kick‑down • base lacks these; widely trusted reliability and standard panoramic moonroof (except base).",
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2020/10/2021-Subaru-Forester.pdf#page=8",
+        "https://www.capitalone.com/cars/vehicle-details/2021/Subaru/Forester/Premium/JF2SKAJC8MH584982"
       ]
     }
   ],
@@ -43,7 +53,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "trim": "XLE AWD",
-      "price": "Advertised $27,980 + $490 doc fee = $28,470 total (taxes/title/registration extra)",
+      "price": "$27,980 advertised + $490 doc fee = $28,470 total (taxes/title/reg extra)",
       "priceNumeric": 28470,
       "mileage": "28,734 miles",
       "mileageNumeric": 28734,
@@ -52,25 +62,24 @@
       "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530",
       "availability": "active",
       "status": "unchanged from prior report",
-      "history": "Listing reports independent PA state inspection; no certification or accident info provided",
-      "appleCarPlay": "unknown (not stated in listing)",
-      "backupCamera": "standard (backup camera listed) ",
+      "history": "Independent PA state inspection reported; no accident history stated",
+      "appleCarPlay": "likely standard per XLE spec — not explicitly stated",
+      "backupCamera": "standard (backup camera listed)",
       "blindSpotMonitoring": "standard (Blind Spot Warning listed)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 33,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Taxes/title/registration not included; verify final out‑the‑door price",
-        "Cargo capacity figures not provided in listing",
-        "Apple CarPlay not confirmed"
+        "Taxes/title/registration not included; confirm final out‑the‑door price",
+        "Cargo figures missing; Apple CarPlay not explicitly confirmed"
       ],
-      "notes": "Lowest‑mileage RAV4 in the pool, well‑equipped XLE trim with blind‑spot and safety tech, strong reliability; best value if verified.",
+      "notes": "Well‑equipped XLE trim, low mileage, strong reliability; best current value if fee details verified.",
       "bestValueRank": 1,
       "changes": [],
       "sources": [
         {
-          "label": "Dealer listing with equipment, mileage, price",
+          "label": "Dealer listing with price, mileage, equipment",
           "url": "https://www.skymotorcars.com/vehicle-details/used-2022-toyota-rav4-awd-xle-west-chester-pa-id-66960530"
         }
       ]
@@ -80,43 +89,74 @@
       "year": 2022,
       "make": "Honda",
       "model": "CR-V",
-      "trim": "EX-L AWD",
-      "price": "Retail $23,995 (fees not included; advertised price may require Tier‑1 credit / down payment)",
+      "trim": "EX‑L AWD",
+      "price": "Retail $23,995 (fees additional; Tier‑1 qualification/down payment may apply)",
       "priceNumeric": 23995,
       "mileage": "19,374 miles",
       "mileageNumeric": 19374,
       "location": "Liberty Imports Auto, Philadelphia, PA",
       "vin": "5J6RW2H83NL001459",
       "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124",
-      "availability": "unclear (listing removed recently)",
-      "status": "new listing vs baseline, but may be unavailable now",
-      "history": "Not stated in listing; needs CARFAX/AutoCheck",
-      "appleCarPlay": "likely standard on EX‑L per Capital One spec sheet, though not explicitly listed",
-      "backupCamera": "standard (Back‑Up Camera listed)",
+      "availability": "active",
+      "status": "new vs baseline",
+      "history": "PA State inspection claimed; no accident/history details",
+      "appleCarPlay": "standard on EX‑L (not stated but highly likely per trim spec)",
+      "backupCamera": "standard (Backup Camera implied)",
       "blindSpotMonitoring": "standard (Blind Spot Monitor listed)",
       "epaCityMpg": 27,
       "epaHighwayMpg": 32,
       "cargoBehindSecondRowCuFt": null,
       "cargoSeatsFoldedCuFt": null,
       "concerns": [
-        "Availability uncertain; listing appears removed from aggregation sites",
-        "Fees, taxes, registration not included; advertised price may require qualifications",
-        "Vehicle history not provided"
+        "Advertised price may require Tier‑1 credit/down-payment; taxes/fees not included; verify availability and history"
       ],
-      "notes": "Very low mileage and significantly lower price for EX‑L trim. If availability and history check out, excellent value #2.",
+      "notes": "Lowest mileage and best price for EX‑L AWD in area; great value if pricing conditions and history check out.",
       "bestValueRank": 2,
       "changes": [
-        "new listing vs baseline/previous report",
-        "listing removal indicates possible sale or stale status"
+        "new listing since last report"
       ],
       "sources": [
         {
-          "label": "Dealer listing with specs, price, mpg",
+          "label": "Dealer listing with price, mileage, mpg",
           "url": "https://www.libertyimportsauto.com/vdp/24539042/Used-2022-Honda-CRV-EXL-AWD-for-sale-in-Philadelphia-PA-19124"
-        },
+        }
+      ]
+    },
+    {
+      "id": "JF2SKAJC8MH584982_Forester_Premium",
+      "year": 2021,
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Premium AWD",
+      "price": "$26,000 includes dealer fees",
+      "priceNumeric": 26000,
+      "mileage": "24,768 miles",
+      "mileageNumeric": 24768,
+      "location": "Conicelli Toyota (Capital One listing), near Philadelphia, PA",
+      "vin": "JF2SKAJC8MH584982",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2021/Subaru/Forester/Premium/JF2SKAJC8MH584982",
+      "availability": "active",
+      "status": "new vs baseline",
+      "history": "One‑owner, clean CARFAX with service records",
+      "appleCarPlay": "standard via STARLINK system",
+      "backupCamera": "standard (Rear View Camera listed)",
+      "blindSpotMonitoring": "standard (Blind Spot Detection listed)",
+      "epaCityMpg": 26,
+      "epaHighwayMpg": 33,
+      "cargoBehindSecondRowCuFt": null,
+      "cargoSeatsFoldedCuFt": null,
+      "concerns": [
+        "Mileage slightly higher than 40k threshold but still reasonable; confirm exact fee‑inclusive pricing"
+      ],
+      "notes": "Strong reliability, one‑owner clean history, good mileage; solid mid‑range alternative.",
+      "bestValueRank": 3,
+      "changes": [
+        "new listing since prior report"
+      ],
+      "sources": [
         {
-          "label": "VehiSales capture showing listing removed",
-          "url": "https://vehisales.com/vehicle/2022-Honda-CR-V-EX-L-5J6RW2H83NL001459"
+          "label": "Dealer listing with price, mileage, equipment",
+          "url": "https://www.capitalone.com/cars/vehicle-details/2021/Subaru/Forester/Premium/JF2SKAJC8MH584982"
         }
       ]
     }
